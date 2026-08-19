@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <!-- Índice lateral-->
+  <nav class="indice" aria-label="Índice de secciones">
+    <span class="indice-titulo">Índice</span>
+    <ol>
+      <li><a href="index.html" class="indice-link"><span class="num"></span>Biografía</a></li>
+      <li><a href="lineas.html" class="indice-link"><span class="num"></span>Valores y Habilidades</a></li>
+      <li><a href="publicaciones.html" class="indice-link"><span class="num"></span>Publicaciones</a></li>
+      <li><a href="contactos.html" class="indice-link"><span class="num"></span>Contacto</a></li>
+    </ol>
+  </nav>
+
+  <!--boton para plegar el menu en celulares-->
+  <button class="indice-toggle" id="indiceToggle" aria-label="Abrir índice" aria-expanded="false">Índice</button>
+
+  <!--contenido de la pagina-->
+  <main> 
+    <header>
+      <h1>Contactos</h1>
+    </header>
+
+    <section id="contacto" class="seccion" data-section="contacto">
+      <div class="marca-seccion"><span class="num"></span><span class="linea"></span></div>
+      <h2>Contacto</h2>
+      <div class="contenido contacto-grid">
+        <a class="dato-contacto" href="mailto:antoniofernandez77740@gmail.com">
+
+          <span class="etiqueta">Correo</span>
+          <span class="valor">antoniofernandez77740@gmail.com</span>
+
+        </a>
+        <a class="dato-contacto" href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">
+          <span class="etiqueta">ORCID</span>
+          <span class="valor">0000-0000-0000-0000</span>
+        </a>
+        <div class="dato-contacto">
+          <span class="etiqueta">Institución</span>
+          <span class="valor">UCATEBA</span>
+        </div>
+        <a class="dato-contacto"
+          href="https://www.linkedin.com/in/israel-adames-88124b366/"
+          target="_blank"
+          rel="noopener">
+          <span class="etiqueta">LinkedIn</span>
+          <span class="valor">Israel Adames</span>
+        </a>
+        
+      </div>
+    </section>
+    
+    <footer class="pie">
+      <p>© <span id="anioActual"></span> — Ing. Israel Adames — UCATEBA</p>
+    </footer>
+  
+  </main>
+  
+  <script src="script.js"></script>
+
+</body>
+</html>

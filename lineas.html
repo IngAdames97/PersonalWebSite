@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valores y habilidades</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+ 
+  <!-- Índice lateral-->
+  <nav class="indice" aria-label="Índice de secciones">
+    <span class="indice-titulo">Índice</span>
+    <ol>
+      <li><a href="index.html" class="indice-link"><span class="num"></span>Biografía</a></li>
+      <li><a href="lineas.html" class="indice-link"><span class="num"></span>Valores y Habilidades</a></li>
+      <li><a href="publicaciones.html" class="indice-link"><span class="num"></span>Publicaciones</a></li>
+      <li><a href="contactos.html" class="indice-link"><span class="num"></span>Contacto</a></li>
+    </ol>
+  </nav>
+  
+  <!--boton para plegar el menu en celulares-->
+  <button class="indice-toggle" id="indiceToggle" aria-label="Abrir índice" aria-expanded="false">Índice</button>
+
+  <!--contenido de la pagina-->
+  <main>
+    <header>
+      <h1>Valores y habilidades</h1>
+    </header>
+
+    <section id="lineas" class="seccion" data-section="lineas">
+      <div class="marca-seccion"><span class="num"></span><span class="linea"></span></div>
+      <h2>Valores y habilidades</h2>
+      <h3>Valores personales</h3>
+      <div class="contenido grid-lineas">
+        <article class="linea-trabajo">
+          <h3>Honestidad</h3>
+          <p>Soy una persona que pone la verdad por encima de todo</p>
+        </article>
+        <article class="linea-trabajo">
+          <h3>Diciplina</h3>
+          <p>Con persistencia y determinacion podemos llegar a lugares donde ni imaginamos.</p>
+        </article>
+        <article class="linea-trabajo">
+          <h3>Resposabilidad</h3>
+          <p>Este valor va de la mano con la honestidad y la transparencia y son de mi linea a 
+            seguir en la vida laboral, social y personal.</p>
+          </article>
+        </div>
+        <h3>Habilidades blandas</h3>
+        <div class="contenido grid-lineas">
+          <article class="linea-trabajo">
+            <h3>Analitico y Comprensivo</h3>
+            <p>Me considero una persona comprensiva y analitica tanto en el ambito laboral como personal, 
+            ya que pienso que saber escuchar a los demas considerar las posibilidades a menudo es el primer
+            paso para crear buenas relaciones, acuerdos e incluso negocios.</p>
+          </article>
+        <article class="linea-trabajo">
+          <h3>Open mind</h3>
+          <p>Pienso que siempre es un buen punto tener la mente abierta a las posibilidades y pensar 
+            fuera de la caja porque "nadie es dueño de la verdad absoluta". </p>
+          </article>
+          <article class="linea-trabajo">
+            <h3>Liderazgo</h3>
+            <p>Me considero una persona la cual sabe delegar en los demas acciones y rumbos a tomar 
+              ya que tengo experiencia en las que he estado a cargo de grupos a los cuales dirigir 
+              en algunas de las areas en las que me he desempeñado.</p>
+            </article>
+          </div>    
+    </section>
+    
+    <!-- Tabla -->
+    <section id="Habilidades tecnicas">
+      <h3>Habilidades tecnicas</h3>
+      
+      <table border="1">
+        
+        <tr>
+          <th>Lenguajes de programacion</th>
+          <th>Ides & frameworks</th>
+        </tr>
+        
+        <tr>
+                <td>Python, C# y Java</td>
+                <td>.Net Framework y Visual Studio</td>
+              </tr>
+              
+              <tr>
+                <td>HTMl,CSS y Javascipt</td>
+                <td>Tkinter(Phyton)</td>
+              </tr>
+              
+              <tr>
+                <td>C/C++</td>
+                <td>Vs Code</td>
+              </tr>
+              
+              <tr>
+                <td>SQL y Bases De Datos</td>
+                <td>Apache NetBeans</td>
+              </tr>
+              
+            </table>
+          </section>
+          
+          <footer class="pie">
+            <p>© <span id="anioActual"></span> — Ing. Israel Adames — UCATEBA</p>
+          </footer>
+        </main>
+
+        <script src="script.js"></script>
+
+      </body>
+      </html>

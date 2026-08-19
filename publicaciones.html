@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicaciones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <!-- Índice lateral-->
+  <nav class="indice" aria-label="Índice de secciones">
+    <span class="indice-titulo">Índice</span>
+    <ol>
+      <li><a href="index.html" class="indice-link"><span class="num"></span>Biografía</a></li>
+      <li><a href="lineas.html" class="indice-link"><span class="num"></span>Valores y Habilidades</a></li>
+      <li><a href="publicaciones.html" class="indice-link"><span class="num"></span>Publicaciones</a></li>
+      <li><a href="contactos.html" class="indice-link"><span class="num"></span>Contacto</a></li>
+    </ol>
+  </nav>
+
+  <!--boton para plegar el menu en celulares-->
+  <button class="indice-toggle" id="indiceToggle" aria-label="Abrir índice" aria-expanded="false">Índice</button>
+
+  <!--contenido de la pagina-->
+  <main>
+    <header>
+      <h1>Publicaciones o trabajos</h1>
+    </header>
+
+    <section id="publicaciones" class="seccion" data-section="publicaciones">
+      <div class="marca-seccion"><span class="num"></span><span class="linea"></span></div>
+      <h2>Publicaciones</h2>
+      <div class="contenido">
+        <ul class="lista-publicaciones">
+          <li class="publicacion">
+            <span class="anio">2024</span>
+            <div class="detalle">
+              <p class="titulo-pub">Proyecto: Calculadora basica en phyton</p>
+              <a href="https://github.com/IngAdames97/Basic_Calculator_Python">Repositorio del el proyecto</a>
+            </div>
+          </li>
+          <li class="publicacion">
+            <span class="anio">2026</span>
+            <div class="detalle">
+              <p class="titulo-pub">Tarjeta de presentacion</p>
+              <a href="https://github.com/IngAdames97/Presentation_Card">Repositorio del el proyecto</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    
+    <footer class="pie">
+      <p>© <span id="anioActual"></span> — Ing. Israel Adames — UCATEBA</p>
+    </footer>
+
+  </main>
+  
+  <script src="script.js"></script>
+
+</body>
+</html>

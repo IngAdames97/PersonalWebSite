@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Israel — Página personal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<!--Israel Adames 2023-0790 -->
+<!--Maestro: Luciano Valdez-->
+<!--Diseño de paginas Webs II (Proyecto final)-->
+
+<!--Este proyecto esta basado en en la pagina web de muestra que dejo 
+    el Maestro, en este trabajo yo decidi convertir una sola pagina
+    web que el profesor dejo como muestra, ahora en lo que sera un 
+    web site con contenido organizado en diferentes paginas.-->
+
+<body>
+
+  <!-- Índice lateral -->
+  <nav class="indice" aria-label="Índice de secciones">
+    <span class="indice-titulo">Índice</span>
+    <ol>
+      <li><a href="index.html" class="indice-link" data-section="bio"><span class="num"></span>Biografía</a></li>
+      <li><a href="lineas.html" class="indice-link"><span class="num"></span>Valores y Habilidades</a></li>
+      <li><a href="publicaciones.html" class="indice-link"><span class="num"></span>Publicaciones</a></li>
+      <li><a href="contactos.html" class="indice-link"><span class="num"></span>Contacto</a></li>
+    </ol>
+  </nav>
+
+  <!--boton para plegar el menu en celulares-->
+  <button class="indice-toggle" id="indiceToggle" aria-label="Abrir índice" aria-expanded="false">Índice</button>
+
+  <!--contenido de la pagina-->
+  <main>
+    <header class="hero">
+      <div class="hero-encabezado">
+        <div class="hero-texto">
+          <h1>Israel <span class="apellido">Adames</span></h1>
+          <p class="rol">Estudiante de la carrera Ing. En Sistemas Computacionales . — Universidad UCATEBA</p>
+        </div>
+        <img class="foto-perfil" src="images/Israel2.jpeg" alt="Fotografía de Israel [Apellido]">
+      </div>
+      <p class="cita">"With an open mind, always learnig."</p>
+    </header>
+
+    <section id="bio" class="seccion" data-section="bio">
+      <div class="marca-seccion"><span class="num"></span><span class="linea"></span></div>
+      <h2>Biografía</h2>
+      <div class="contenido">
+       <p>
+            Hola, mi nombre es Israel y soy de la localidad de Duvergé, en la República Dominicana. 
+            Actualmente curso la carrera de Ingeniería en Sistemas Computacionales en UCATEBA, 
+            donde cada día fortalezco mis conocimientos en el área de la tecnología y el 
+            desarrollo de software.
+        </p>
+        <br>
+        <p>
+            A lo largo de mi formación académica he aprendido sobre programación, bases de datos,
+            desarrollo web y otras áreas relacionadas con la informática. Disfruto enfrentar nuevos retos,
+            investigar por mi cuenta y poner en práctica lo aprendido mediante proyectos que me permitan 
+            seguir creciendo como futuro profesional.
+        </p>
+        <br>
+        <p>
+            Además de mis estudios universitarios, me dedico al negocio familiar de ferretería y materiales
+            de construcción. Esta experiencia me ha permitido desarrollar habilidades como la responsabilidad,
+            la atención al cliente, el trabajo en equipo y la toma de decisiones, las cuales considero
+            fundamentales tanto en el ámbito laboral como en el personal.
+        </p>
+        <br>
+        <p>
+            Me considero una persona curiosa, perseverante y comprometida con el aprendizaje continuo. 
+            Mi objetivo es seguir perfeccionando mis habilidades técnicas y blandas para convertirme 
+            en un ingeniero capaz de aportar soluciones innovadoras a los problemas del mundo real
+            y contribuir al desarrollo tecnológico de mi comunidad y de mi país.
+        </p>
+ 
+      </div>
+    </section>
+    
+    <footer class="pie">
+      <p>© <span id="anioActual"></span> — Ing. Israel Adames — UCATEBA</p>
+    </footer>
+  
+  </main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
